@@ -34,15 +34,39 @@ My interests include full stack development, database management and software ar
 [![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,azure,aws&theme=light)](https://skillicons.dev)
 
 
+
 ## Selected projects
 
-| Project | Description |
-| :--- | :--- |
-| **FUGA+** | Personal finance and expense management application. |
-| **TOLSTORE Inventory** | Inventory management and business automation. |
-| **Zafira Store** | Full stack e-commerce application. |
-| **CAMPORA** | Agricultural marketplace with offline-first capabilities. |
-| **Data Mining** | Traffic accident analysis and machine learning. |
+### FUGA+
+Personal finance application focused on expense tracking and recurring spending detection.
+
+`React Native` `TypeScript` `FastAPI` `Supabase`
+
+### TOLSTORE Inventory
+Inventory, sales and business management system designed for small businesses.
+
+`JavaScript` `Google Apps Script` `Google Sheets`
+
+### Zafira Store
+Full stack e-commerce application for beauty products, deployed on Microsoft Azure.
+
+`React` `Node.js` `Express` `PostgreSQL` `Azure`
+
+### CAMPORA
+Agricultural marketplace designed to connect rural producers with urban customers.
+
+`PWA` `Hexagonal Architecture` `Offline-first`
+
+### Traffic Accident Analysis
+Data mining and machine learning applied to road accident analysis.
+
+`Python` `Pandas` `Scikit-learn`
+
+### Recommendation Engine
+Distributed recommendation system for e-commerce platforms.
+
+`Kafka` `Spark` `Cassandra` `Neo4j`
+
 
 
 ## GitHub activity
