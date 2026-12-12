@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./banner.png" width="100%" alt="Lorena Barragán" />
+  <img src="./banner.png?v=2" width="100%" alt="Lorena Barragán Barragán" />
 </div>
 
 ## About me
